@@ -1,0 +1,8 @@
+{
+  "name": "Minh Đông Eco — Giải Pháp Sản Phẩm Thân Thiện Môi Trường",
+  "description": "Website giới thiệu Công ty TNHH Sản Phẩm Xanh Minh Đông chuyên cung cấp bao bì sinh học, vật dụng tre trúc và dịch vụ chuyển đổi xanh tại 768 Huỳnh Tấn Phát, Tân Thuận, TP. Hồ Chí Minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
